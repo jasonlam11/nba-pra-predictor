@@ -1549,6 +1549,11 @@
   "player_id": 1631108,
   "source": "nba_static"
  },
+ "4432586": {
+  "name": "Nate Bittle",
+  "player_id": 904432586,
+  "source": "synthetic"
+ },
  "4432639": {
   "name": "Jabari Smith Jr.",
   "player_id": 1631095,
@@ -2284,6 +2289,11 @@
   "player_id": 1642917,
   "source": "nba_static"
  },
+ "4702099": {
+  "name": "Zack Austin",
+  "player_id": 1643113,
+  "source": "nba_static"
+ },
  "4702134": {
   "name": "Norchad Omier",
   "player_id": 1641807,
@@ -2618,6 +2628,11 @@
   "name": "Nikola Jovic",
   "player_id": 1631107,
   "source": "nba_static"
+ },
+ "4997530": {
+  "name": "Khalifa Diop",
+  "player_id": 904997530,
+  "source": "synthetic"
  },
  "4997536": {
   "name": "Gui Santos",
