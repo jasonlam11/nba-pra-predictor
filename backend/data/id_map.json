@@ -2809,6 +2809,11 @@
   "player_id": 1642276,
   "source": "nba_static"
  },
+ "5105626": {
+  "name": "Tyler Bilodeau",
+  "player_id": 905105626,
+  "source": "synthetic"
+ },
  "5105637": {
   "name": "Adem Bona",
   "player_id": 1641737,
