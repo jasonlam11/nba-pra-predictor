@@ -1019,6 +1019,11 @@
   "player_id": 1630811,
   "source": "nba_static"
  },
+ "4279143": {
+  "name": "Tyreke Key",
+  "player_id": 904279143,
+  "source": "synthetic"
+ },
  "4279147": {
   "name": "Lucas Williamson",
   "player_id": 904279147,
@@ -2163,6 +2168,11 @@
   "name": "KJ Simpson",
   "player_id": 1642354,
   "source": "nba_static"
+ },
+ "4683860": {
+  "name": "Quadir Copeland",
+  "player_id": 904683860,
+  "source": "synthetic"
  },
  "4683934": {
   "name": "Jahmai Mashack",
