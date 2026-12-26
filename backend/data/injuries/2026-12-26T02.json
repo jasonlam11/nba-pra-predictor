@@ -1,0 +1,1145 @@
+{
+ "date": "2026-12-26",
+ "captured_hour_utc": 2,
+ "captured_at": "2026-12-26T02:30:11+00:00",
+ "source": "site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
+ "source_timestamp": "2026-12-26T02:30:04Z",
+ "absent_statuses": [
+  "doubtful",
+  "out"
+ ],
+ "n_entries": 110,
+ "entries": [
+  {
+   "name": "Aaron Wiggins",
+   "team": "ATL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Achilles",
+   "reported": "2026-12-19T21:43Z",
+   "espn_id": 4397183,
+   "expected_minutes": 24.8
+  },
+  {
+   "name": "Mouhamed Gueye",
+   "team": "ATL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Foot",
+   "reported": "2026-12-16T15:46Z",
+   "espn_id": 4712863,
+   "expected_minutes": 10.5
+  },
+  {
+   "name": "CJ McCollum",
+   "team": "ATL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Calf",
+   "reported": "2026-12-15T18:49Z",
+   "espn_id": 2490149,
+   "expected_minutes": 26.2
+  },
+  {
+   "name": "Jalen Johnson",
+   "team": "ATL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-14T23:24Z",
+   "espn_id": 4701230,
+   "expected_minutes": 31.6
+  },
+  {
+   "name": "Asa Newell",
+   "team": "ATL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Toe",
+   "reported": "2026-11-17T21:16Z",
+   "espn_id": 4873201,
+   "expected_minutes": 11.8
+  },
+  {
+   "name": "Henri Veesaar",
+   "team": "ATL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-09-21T19:50Z",
+   "espn_id": null,
+   "expected_minutes": 0.0
+  },
+  {
+   "name": "Amari Williams",
+   "team": "BOS",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Teeth",
+   "reported": "2026-12-24T20:15Z",
+   "espn_id": 4702745,
+   "expected_minutes": 3.9
+  },
+  {
+   "name": "Nolan Traore",
+   "team": "BKN",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Hamstring",
+   "reported": "2026-11-23T15:22Z",
+   "espn_id": 5279130,
+   "expected_minutes": 24.2
+  },
+  {
+   "name": "Coby White",
+   "team": "CHA",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Groin",
+   "reported": "2026-12-25T22:36Z",
+   "espn_id": 4395651,
+   "expected_minutes": 29.0
+  },
+  {
+   "name": "Moussa Diabate",
+   "team": "CHA",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Concussion",
+   "reported": "2026-12-25T22:28Z",
+   "espn_id": 4433249,
+   "expected_minutes": 28.2
+  },
+  {
+   "name": "Grayson Allen",
+   "team": "CHA",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Knee",
+   "reported": "2026-12-25T22:25Z",
+   "espn_id": 3135045,
+   "expected_minutes": 29.9
+  },
+  {
+   "name": "Kon Knueppel",
+   "team": "CHA",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Hamstring",
+   "reported": "2026-12-20T22:08Z",
+   "espn_id": 5061575,
+   "expected_minutes": 28.3
+  },
+  {
+   "name": "Caleb Wilson",
+   "team": "CHI",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Hand",
+   "reported": "2026-12-25T23:49Z",
+   "espn_id": 5095151,
+   "expected_minutes": 30.7
+  },
+  {
+   "name": "Patrick Williams",
+   "team": "CHI",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Hamstring",
+   "reported": "2026-12-25T23:18Z",
+   "espn_id": 4431687,
+   "expected_minutes": 19.6
+  },
+  {
+   "name": "Jalen Smith",
+   "team": "CHI",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Calf",
+   "reported": "2026-12-25T23:13Z",
+   "espn_id": 4397189,
+   "expected_minutes": 25.9
+  },
+  {
+   "name": "Noa Essengue",
+   "team": "CHI",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Hip",
+   "reported": "2026-12-25T23:06Z",
+   "espn_id": 5242496,
+   "expected_minutes": 15.5
+  },
+  {
+   "name": "Jaylon Tyson",
+   "team": "CLE",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-23T17:26Z",
+   "espn_id": 4683747,
+   "expected_minutes": 22.8
+  },
+  {
+   "name": "Nae'Qwan Tomlin",
+   "team": "CLE",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Back",
+   "reported": "2026-12-14T22:05Z",
+   "espn_id": 5106268,
+   "expected_minutes": 9.6
+  },
+  {
+   "name": "Tobi Lawal",
+   "team": "DAL",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Ankle",
+   "reported": "2026-12-25T23:42Z",
+   "espn_id": 5106040,
+   "expected_minutes": 4.6
+  },
+  {
+   "name": "Tarik Biberovic",
+   "team": "DAL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Heel",
+   "reported": "2026-12-25T23:35Z",
+   "espn_id": null,
+   "expected_minutes": 0.0
+  },
+  {
+   "name": "Naji Marshall",
+   "team": "DAL",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Shoulder",
+   "reported": "2026-12-25T23:31Z",
+   "espn_id": 4278594,
+   "expected_minutes": 20.2
+  },
+  {
+   "name": "Kyrie Irving",
+   "team": "DAL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-25T23:27Z",
+   "espn_id": 6442,
+   "expected_minutes": 31.3
+  },
+  {
+   "name": "Jett Howard",
+   "team": "DAL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-23T21:07Z",
+   "espn_id": 5105806,
+   "expected_minutes": 3.9
+  },
+  {
+   "name": "Dereck Lively II",
+   "team": "DAL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Foot",
+   "reported": "2026-12-21T15:08Z",
+   "espn_id": 4683688,
+   "expected_minutes": 16.4
+  },
+  {
+   "name": "P.J. Washington",
+   "team": "DAL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Finger",
+   "reported": "2026-12-16T23:07Z",
+   "espn_id": 4278078,
+   "expected_minutes": 28.5
+  },
+  {
+   "name": "Rui Hachimura",
+   "team": "DEN",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Illness",
+   "reported": "2026-12-25T20:34Z",
+   "espn_id": 4066648,
+   "expected_minutes": 29.4
+  },
+  {
+   "name": "Spencer Jones",
+   "team": "DEN",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Thumb",
+   "reported": "2026-12-25T01:03Z",
+   "espn_id": 4592427,
+   "expected_minutes": 15.9
+  },
+  {
+   "name": "Trevon Brazile",
+   "team": "DEN",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Thumb",
+   "reported": "2026-12-25T00:53Z",
+   "espn_id": 4698719,
+   "expected_minutes": 17.8
+  },
+  {
+   "name": "DeMar DeRozan",
+   "team": "DEN",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Personal",
+   "reported": "2026-12-24T23:30Z",
+   "espn_id": 3978,
+   "expected_minutes": 18.4
+  },
+  {
+   "name": "Jalen Duren",
+   "team": "DET",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Hamstring",
+   "reported": "2026-12-25T22:58Z",
+   "espn_id": 4433621,
+   "expected_minutes": 25.7
+  },
+  {
+   "name": "Cade Cunningham",
+   "team": "DET",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-10T20:24Z",
+   "espn_id": 4432166,
+   "expected_minutes": 35.1
+  },
+  {
+   "name": "Taurean Prince",
+   "team": "DET",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-11-24T18:33Z",
+   "espn_id": 2990962,
+   "expected_minutes": 22.4
+  },
+  {
+   "name": "De'Anthony Melton",
+   "team": "GSW",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-25T00:52Z",
+   "espn_id": 4066436,
+   "expected_minutes": 25.0
+  },
+  {
+   "name": "Moses Moody",
+   "team": "GSW",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-11T01:09Z",
+   "espn_id": 4432171,
+   "expected_minutes": 31.1
+  },
+  {
+   "name": "Jimmy Butler III",
+   "team": "GSW",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-11T01:02Z",
+   "espn_id": 6430,
+   "expected_minutes": 29.7
+  },
+  {
+   "name": "Kristaps Porzingis",
+   "team": "GSW",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Illness",
+   "reported": "2026-11-06T21:26Z",
+   "espn_id": 3102531,
+   "expected_minutes": 25.8
+  },
+  {
+   "name": "Jabari Smith Jr.",
+   "team": "HOU",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-22T17:27Z",
+   "espn_id": 4432639,
+   "expected_minutes": 29.0
+  },
+  {
+   "name": "Braden Smith",
+   "team": "IND",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Illness",
+   "reported": "2026-12-25T15:49Z",
+   "espn_id": 5105854,
+   "expected_minutes": 14.7
+  },
+  {
+   "name": "Tyrese Haliburton",
+   "team": "IND",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Hamstring",
+   "reported": "2026-12-19T00:26Z",
+   "espn_id": 4396993,
+   "expected_minutes": 26.8
+  },
+  {
+   "name": "Quenton Jackson",
+   "team": "IND",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Foot",
+   "reported": "2026-12-04T18:42Z",
+   "espn_id": 4592829,
+   "expected_minutes": 20.2
+  },
+  {
+   "name": "Ben Sheppard",
+   "team": "IND",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-10-28T21:41Z",
+   "espn_id": 4433076,
+   "expected_minutes": 19.4
+  },
+  {
+   "name": "Darius Garland",
+   "team": "LAC",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-26T01:43Z",
+   "espn_id": 4396907,
+   "expected_minutes": 28.6
+  },
+  {
+   "name": "Isaiah Jackson",
+   "team": "LAC",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Illness",
+   "reported": "2026-12-26T01:37Z",
+   "espn_id": 4432170,
+   "expected_minutes": 14.4
+  },
+  {
+   "name": "Bradley Beal",
+   "team": "LAC",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-10-15T01:03Z",
+   "espn_id": 6580,
+   "expected_minutes": 20.2
+  },
+  {
+   "name": "Jordan Miller",
+   "team": "LAC",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Shoulder",
+   "reported": "2026-08-26T20:04Z",
+   "espn_id": 4396818,
+   "expected_minutes": 23.3
+  },
+  {
+   "name": "Luka Doncic",
+   "team": "LAL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Quadriceps",
+   "reported": "2026-12-25T01:17Z",
+   "espn_id": 3945274,
+   "expected_minutes": 35.2
+  },
+  {
+   "name": "Quinten Post",
+   "team": "MEM",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-26T01:09Z",
+   "espn_id": 4593016,
+   "expected_minutes": 6.5
+  },
+  {
+   "name": "Karim Lopez",
+   "team": "MEM",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Hamstring",
+   "reported": "2026-12-21T19:11Z",
+   "espn_id": 5231919,
+   "expected_minutes": 3.1
+  },
+  {
+   "name": "Lawson Lovering",
+   "team": "MEM",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Toe",
+   "reported": "2026-12-15T15:22Z",
+   "espn_id": 4596528,
+   "expected_minutes": 11.6
+  },
+  {
+   "name": "Ty Jerome",
+   "team": "MEM",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Hamstring",
+   "reported": "2026-12-10T19:22Z",
+   "espn_id": 4065733,
+   "expected_minutes": 27.8
+  },
+  {
+   "name": "GG Jackson",
+   "team": "MEM",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Foot",
+   "reported": "2026-11-17T23:18Z",
+   "espn_id": 5105550,
+   "expected_minutes": 14.6
+  },
+  {
+   "name": "Richie Saunders",
+   "team": "MEM",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-11-07T17:24Z",
+   "espn_id": null,
+   "expected_minutes": 0.0
+  },
+  {
+   "name": "Nate Ament",
+   "team": "MIL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Back",
+   "reported": "2026-12-24T00:00Z",
+   "espn_id": 5164559,
+   "expected_minutes": 19.5
+  },
+  {
+   "name": "Tyler Herro",
+   "team": "MIL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Back",
+   "reported": "2026-12-23T19:07Z",
+   "espn_id": 4395725,
+   "expected_minutes": 33.1
+  },
+  {
+   "name": "Caris LeVert",
+   "team": "MIL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-22T22:51Z",
+   "espn_id": 2991043,
+   "expected_minutes": 11.3
+  },
+  {
+   "name": "Jaime Jaquez Jr.",
+   "team": "MIL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-22T22:51Z",
+   "espn_id": 4432848,
+   "expected_minutes": 27.4
+  },
+  {
+   "name": "Myles Turner",
+   "team": "MIL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-11-30T19:18Z",
+   "espn_id": 3133628,
+   "expected_minutes": 25.0
+  },
+  {
+   "name": "Jonathan Kuminga",
+   "team": "MIN",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Foot",
+   "reported": "2026-12-25T19:20Z",
+   "espn_id": 4433247,
+   "expected_minutes": 33.6
+  },
+  {
+   "name": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Wrist",
+   "reported": "2026-12-24T23:12Z",
+   "espn_id": 4432847,
+   "expected_minutes": 27.3
+  },
+  {
+   "name": "Bones Hyland",
+   "team": "MIN",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-24T23:09Z",
+   "espn_id": 4592492,
+   "expected_minutes": 24.9
+  },
+  {
+   "name": "Joan Beringer",
+   "team": "MIN",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-24T23:06Z",
+   "espn_id": 5279133,
+   "expected_minutes": 18.1
+  },
+  {
+   "name": "Anthony Edwards",
+   "team": "MIN",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-24T19:06Z",
+   "espn_id": 4594268,
+   "expected_minutes": 34.0
+  },
+  {
+   "name": "Karlo Matkovic",
+   "team": "NOP",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Achilles",
+   "reported": "2026-12-25T22:48Z",
+   "espn_id": 4997538,
+   "expected_minutes": 13.5
+  },
+  {
+   "name": "Bennedict Mathurin",
+   "team": "NOP",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Foot",
+   "reported": "2026-12-25T22:45Z",
+   "espn_id": 4683634,
+   "expected_minutes": 13.6
+  },
+  {
+   "name": "Miles McBride",
+   "team": "NYK",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Groin",
+   "reported": "2026-12-24T21:52Z",
+   "espn_id": 4431823,
+   "expected_minutes": 17.0
+  },
+  {
+   "name": "Landry Shamet",
+   "team": "NYK",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Calf",
+   "reported": "2026-12-24T21:50Z",
+   "espn_id": 3914044,
+   "expected_minutes": 31.0
+  },
+  {
+   "name": "Mohamed Diawara",
+   "team": "NYK",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Calf",
+   "reported": "2026-12-18T22:56Z",
+   "espn_id": 5289900,
+   "expected_minutes": 10.7
+  },
+  {
+   "name": "Jaylin Williams",
+   "team": "OKC",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Illness",
+   "reported": "2026-12-24T22:04Z",
+   "espn_id": 4432823,
+   "expected_minutes": 17.5
+  },
+  {
+   "name": "Ajay Mitchell",
+   "team": "OKC",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-19T19:23Z",
+   "espn_id": 4900671,
+   "expected_minutes": 30.9
+  },
+  {
+   "name": "Jalen Williams",
+   "team": "OKC",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Leg",
+   "reported": "2026-11-23T18:43Z",
+   "espn_id": 4593803,
+   "expected_minutes": 25.9
+  },
+  {
+   "name": "Thomas Sorber",
+   "team": "OKC",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-11-18T00:01Z",
+   "espn_id": null,
+   "expected_minutes": 0.0
+  },
+  {
+   "name": "Cason Wallace",
+   "team": "OKC",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Shoulder",
+   "reported": "2026-10-31T01:16Z",
+   "espn_id": 4683692,
+   "expected_minutes": 23.8
+  },
+  {
+   "name": "Chet Holmgren",
+   "team": "OKC",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-10-31T01:02Z",
+   "espn_id": 4433255,
+   "expected_minutes": 29.9
+  },
+  {
+   "name": "Jase Richardson",
+   "team": "ORL",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Concussion",
+   "reported": "2026-12-25T22:06Z",
+   "espn_id": 5239561,
+   "expected_minutes": 7.3
+  },
+  {
+   "name": "Franz Wagner",
+   "team": "ORL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-23T16:18Z",
+   "espn_id": 4566434,
+   "expected_minutes": 33.9
+  },
+  {
+   "name": "Paolo Banchero",
+   "team": "ORL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-21T16:20Z",
+   "espn_id": 4432573,
+   "expected_minutes": 37.3
+  },
+  {
+   "name": "Goga Bitadze",
+   "team": "ORL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Pectoral",
+   "reported": "2026-12-20T20:01Z",
+   "espn_id": 4348700,
+   "expected_minutes": 27.6
+  },
+  {
+   "name": "Noah Penda",
+   "team": "ORL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Hamstring",
+   "reported": "2026-12-15T22:37Z",
+   "espn_id": 5214637,
+   "expected_minutes": 6.1
+  },
+  {
+   "name": "Jonathan Isaac",
+   "team": "ORL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-15T22:34Z",
+   "espn_id": 4065654,
+   "expected_minutes": 8.8
+  },
+  {
+   "name": "Izaiyah Nelson",
+   "team": "ORL",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-11T04:48Z",
+   "espn_id": null,
+   "expected_minutes": 0.0
+  },
+  {
+   "name": "Joel Embiid",
+   "team": "PHI",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-25T16:11Z",
+   "espn_id": 3059318,
+   "expected_minutes": 32.2
+  },
+  {
+   "name": "Ariel Hukporti",
+   "team": "PHI",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Achilles",
+   "reported": "2026-10-06T19:17Z",
+   "espn_id": 4871141,
+   "expected_minutes": 7.5
+  },
+  {
+   "name": "Collin Gillespie",
+   "team": "PHX",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-25T23:48Z",
+   "espn_id": 4278585,
+   "expected_minutes": 27.5
+  },
+  {
+   "name": "Dillon Brooks",
+   "team": "PHX",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-24T00:34Z",
+   "espn_id": 3155526,
+   "expected_minutes": 28.9
+  },
+  {
+   "name": "Koa Peat",
+   "team": "PHX",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-24T00:29Z",
+   "espn_id": 5041953,
+   "expected_minutes": 4.7
+  },
+  {
+   "name": "Mark Williams",
+   "team": "PHX",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Shoulder",
+   "reported": "2026-09-11T16:03Z",
+   "espn_id": 4701232,
+   "expected_minutes": 21.2
+  },
+  {
+   "name": "Damian Lillard",
+   "team": "POR",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Calf",
+   "reported": "2026-12-15T20:08Z",
+   "espn_id": 6606,
+   "expected_minutes": 29.5
+  },
+  {
+   "name": "Vit Krejci",
+   "team": "POR",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-11-11T19:56Z",
+   "espn_id": 4578893,
+   "expected_minutes": 8.8
+  },
+  {
+   "name": "Shaedon Sharpe",
+   "team": "POR",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-08-24T20:23Z",
+   "espn_id": 4914336,
+   "expected_minutes": 16.6
+  },
+  {
+   "name": "Keegan Murray",
+   "team": "SAC",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-24T01:01Z",
+   "espn_id": 4594327,
+   "expected_minutes": 32.9
+  },
+  {
+   "name": "Leaky Black",
+   "team": "SAC",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-23T21:22Z",
+   "espn_id": 4395650,
+   "expected_minutes": 15.0
+  },
+  {
+   "name": "Ben Simmons",
+   "team": "SAC",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Achilles",
+   "reported": "2026-10-21T04:22Z",
+   "espn_id": null,
+   "expected_minutes": 0.0
+  },
+  {
+   "name": "Maliq Brown",
+   "team": "SAS",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Lower Leg",
+   "reported": "2026-12-22T16:11Z",
+   "espn_id": 5105337,
+   "expected_minutes": 1.0
+  },
+  {
+   "name": "Jayden Quaintance",
+   "team": "SAS",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-14T22:27Z",
+   "espn_id": null,
+   "expected_minutes": 0.0
+  },
+  {
+   "name": "De'Aaron Fox",
+   "team": "SAS",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Hamstring",
+   "reported": "2026-12-14T17:28Z",
+   "espn_id": 4066259,
+   "expected_minutes": 30.1
+  },
+  {
+   "name": "Keldon Johnson",
+   "team": "SAS",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Hamstring",
+   "reported": "2026-12-10T16:22Z",
+   "espn_id": 4395723,
+   "expected_minutes": 22.5
+  },
+  {
+   "name": "Jamison Battle",
+   "team": "TOR",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Ankle",
+   "reported": "2026-12-25T22:11Z",
+   "espn_id": 4431893,
+   "expected_minutes": 23.9
+  },
+  {
+   "name": "Jakob Poeltl",
+   "team": "TOR",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Oblique",
+   "reported": "2026-12-25T21:55Z",
+   "espn_id": 3134908,
+   "expected_minutes": 28.4
+  },
+  {
+   "name": "Trayce Jackson-Davis",
+   "team": "TOR",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-21T21:33Z",
+   "espn_id": 4431684,
+   "expected_minutes": 9.3
+  },
+  {
+   "name": "Scottie Barnes",
+   "team": "TOR",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-20T19:05Z",
+   "espn_id": 4433134,
+   "expected_minutes": 36.2
+  },
+  {
+   "name": "Kawhi Leonard",
+   "team": "TOR",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-12-17T19:26Z",
+   "espn_id": 6450,
+   "expected_minutes": 31.0
+  },
+  {
+   "name": "Lauri Markkanen",
+   "team": "UTA",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Calf",
+   "reported": "2026-12-26T00:21Z",
+   "espn_id": 4066336,
+   "expected_minutes": 31.9
+  },
+  {
+   "name": "Jusuf Nurkic",
+   "team": "UTA",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Foot",
+   "reported": "2026-12-26T00:15Z",
+   "espn_id": 3102530,
+   "expected_minutes": 21.4
+  },
+  {
+   "name": "Josh Green",
+   "team": "UTA",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Ankle",
+   "reported": "2026-12-22T18:34Z",
+   "espn_id": 4432811,
+   "expected_minutes": 19.7
+  },
+  {
+   "name": "Darryn Peterson",
+   "team": "UTA",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Groin",
+   "reported": "2026-12-15T17:32Z",
+   "espn_id": 5041955,
+   "expected_minutes": 30.6
+  },
+  {
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Back",
+   "reported": "2026-12-25T21:54Z",
+   "espn_id": 6583,
+   "expected_minutes": 35.6
+  },
+  {
+   "name": "Kyshawn George",
+   "team": "WAS",
+   "status": "Day-To-Day",
+   "status_code": "INJURY_STATUS_DAYTODAY",
+   "description": "Groin",
+   "reported": "2026-12-25T21:52Z",
+   "espn_id": 5174563,
+   "expected_minutes": 33.6
+  },
+  {
+   "name": "Tristan Vukcevic",
+   "team": "WAS",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Hip",
+   "reported": "2026-12-02T20:48Z",
+   "espn_id": 4997537,
+   "expected_minutes": 17.5
+  },
+  {
+   "name": "Justin Champagnie",
+   "team": "WAS",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Foot",
+   "reported": "2026-10-28T18:38Z",
+   "espn_id": 4432907,
+   "expected_minutes": 22.2
+  },
+  {
+   "name": "Jamir Watkins",
+   "team": "WAS",
+   "status": "Out",
+   "status_code": "INJURY_STATUS_OUT",
+   "description": "Knee",
+   "reported": "2026-07-30T20:11Z",
+   "espn_id": 4606840,
+   "expected_minutes": 24.7
+  }
+ ],
+ "team_absent_minutes": {
+  "1610612737": 104.9,
+  "1610612738": 3.9,
+  "1610612739": 32.4,
+  "1610612740": 27.1,
+  "1610612741": 56.6,
+  "1610612742": 80.1,
+  "1610612743": 81.5,
+  "1610612744": 111.6,
+  "1610612745": 29.0,
+  "1610612746": 86.5,
+  "1610612747": 35.2,
+  "1610612749": 116.3,
+  "1610612750": 137.9,
+  "1610612751": 24.2,
+  "1610612752": 66.2,
+  "1610612753": 113.7,
+  "1610612754": 66.3,
+  "1610612755": 32.2,
+  "1610612756": 82.3,
+  "1610612757": 54.9,
+  "1610612758": 47.9,
+  "1610612759": 52.6,
+  "1610612760": 128.0,
+  "1610612761": 104.9,
+  "1610612762": 50.3,
+  "1610612763": 52.0,
+  "1610612764": 64.4,
+  "1610612765": 83.2,
+  "1610612766": 85.5
+ }
+}
