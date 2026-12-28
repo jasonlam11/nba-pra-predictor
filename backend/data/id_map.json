@@ -2199,6 +2199,11 @@
   "player_id": 1642265,
   "source": "nba_static"
  },
+ "4684443": {
+  "name": "Rafael Castro",
+  "player_id": 904684443,
+  "source": "synthetic"
+ },
  "4684682": {
   "name": "Jonas Aidoo",
   "player_id": 904684682,
